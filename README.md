@@ -1,6 +1,48 @@
 <div align="center">
+<img width="120" height="120" alt="icon" src="https://github.com/user-attachments/assets/f7a237fa-c418-4d9a-96eb-12276b8f28d1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1816"/>
+      <stop offset="100%" stop-color="#0A0908"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D194"/>
+      <stop offset="50%" stop-color="#C89B58"/>
+      <stop offset="100%" stop-color="#9C7338"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C89B58" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#C89B58" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-<img src="public/icon.svg" alt="Harmonix Player" width="120" />
+  <!-- Background rounded rect -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect width="508" height="508" x="2" y="2" rx="110" fill="none" stroke="#3D3224" stroke-width="4"/>
+
+  <!-- Subtle glow -->
+  <circle cx="256" cy="256" r="200" fill="url(#glow)"/>
+
+  <!-- Stylized Vinyl / Audio Waves -->
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#28221B" stroke-width="8"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#322B22" stroke-width="6"/>
+
+  <!-- Music Note in Gold Gradient -->
+  <g transform="translate(18, 0)">
+    <!-- Note Head 1 -->
+    <ellipse cx="190" cy="320" rx="42" ry="32" transform="rotate(-22 190 320)" fill="url(#goldGrad)"/>
+    <!-- Note Head 2 -->
+    <ellipse cx="300" cy="275" rx="42" ry="32" transform="rotate(-22 300 275)" fill="url(#goldGrad)"/>
+    <!-- Stem 1 -->
+    <rect x="214" y="150" width="14" height="165" rx="7" fill="url(#goldGrad)"/>
+    <!-- Stem 2 -->
+    <rect x="324" y="110" width="14" height="160" rx="7" fill="url(#goldGrad)"/>
+    <!-- Beam -->
+    <path d="M 214 150 L 338 110 L 338 138 L 214 178 Z" fill="url(#goldGrad)"/>
+  </g>
+</svg>
+
 
 # Harmonix Player
 
