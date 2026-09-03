@@ -1,0 +1,27 @@
+{
+  "_comment": "Security anti-pattern rules for KAIROS. Run via check_deps.py.",
+  "root": "kairos",
+  "modules": {},
+  "anti_patterns": [
+    {
+      "name": "eval",
+      "rationale": "Use ast.literal_eval or a domain-specific parser instead."
+    },
+    {
+      "name": "exec",
+      "rationale": "Use ast.literal_eval or a domain-specific parser instead."
+    },
+    {
+      "name": "pickle.loads",
+      "rationale": "Untrusted pickle is a remote code execution primitive."
+    },
+    {
+      "name": "subprocess_shell_true",
+      "rationale": "shell=True with untrusted input is a shell-injection sink."
+    },
+    {
+      "name": "yaml.load_unsafe",
+      "rationale": "yaml.load without SafeLoader can construct arbitrary Python objects."
+    }
+  ]
+}

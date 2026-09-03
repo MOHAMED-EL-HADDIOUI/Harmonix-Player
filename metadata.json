@@ -1,0 +1,6 @@
+{
+  "name": "Harmonix Player",
+  "description": "Harmonix Player is a modern offline-first native mobile music player for Android and web with local folder scanning, background playback, lock-screen controls, and an OpenRouter-powered AI music assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

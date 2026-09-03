@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android — Capacitor syncs the web bundle into the APK assets folder,
+# so any leaked secret in the bundle ends up in the repo unless we
+# ignore the synced path. `app/build/` is the gradle build output.
+android/app/src/main/assets/public/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+android/captures/
